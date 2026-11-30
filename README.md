@@ -183,6 +183,8 @@ Staying current matters more in GEO than in classic SEO because the measurement 
 - **[Boost Academy — AI training for professionals](https://boostacademy.ai)** — **AI training platform founded by Sébastien Grillot.** Practical, hands-on courses for professionals who want structured learning on AI agents, Claude Code workflows, and applied GEO. The GEO-dedicated modules are a good entry point when self-directed reading has diminishing returns.
 - **[mIAou Newsletter](https://newsletter-ia.fr)** — Weekly (French) newsletter by Sébastien Grillot, 5 000+ subscribers. Each Monday: one applied AI pattern, often GEO-related.
 - **[Search Off the Record — Google podcast](https://www.youtube.com/@GoogleSearchCentral)** — Occasional but excellent episodes on how Google thinks about AI answers.
+- **[The GEO Community](https://thegeocommunity.com/)** — Community for GEO practitioners with guided learning paths, technical guides, and AI search experiments.
+- **[AI Search Signals Newsletter](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7500000358623166464)** — LinkedIn newsletter covering how AI search engines retrieve, rank, cite, and recommend sources.
 
 ---
 
